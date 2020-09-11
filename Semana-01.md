@@ -22,20 +22,95 @@ Es como una caja negra que recibe el programa, hace una revisión de semántica 
 ### Máquina Abstracta: 
 Máquina de Turing
 
+# 4/9/2020
 ## Proceso de compilación
 Etapas:
 1. **Análisis Léxico:** Scanning o Análisis lineal.
 
+->Su salida son pares de la palabra y su clasificación
+
 Objetivos: Reconocer palabras y clasificar palabras.
 
 Retos: Identificar donde empieza y termina cada palabra y determinar que clasificación tiene cada palabra entre palabras comunes, palabras reservadas, identificador, números, operadores...
+* Divide el texto del programa en "palabras" o "tokens"
+* Debe poder hacer la distinción entre = y ==. 
+* Cada token representa una secuencia lógica de caracteres.
+* La secuencia de caracteres formando un token se llama el "lexema" para el token
+* Una tabla de símbolos es una estructura de datos conteniendo un registro para cada identificador y sus atributos.
 
-Debe poder hacer la distinción entre = y ==. 
-Cada token representa una secuencia lógica de caracteres.
+2. **Parsing:** Análisis sintáctico o Análisis jerárquicos
 
-2. **Parsing:**
+->Recibe los pares que envía el análisis léxico y retorna un árbol de parseo
+
+* Diagramas(árboles)
+* Entender la estructura de la secuencia
+* Diagramar secuencias
+ 
+
 3. **Análisis Semántico**
+
+-> Recibe el árbol de prseo (AST)
+
+* Verifica que la sentencia tenga un sentido "lógico" y "correcto" por ejemplo asignar un string como un int.
+* Es una tarea complicada
+* Tener cuidado con las ambigüedades
+
 4. **Optimización:**
+
+* La meta es modificar el programa de tal manera que sea capaz de utilizar menos recursos.
+* Automáticamente se modifican los programas de tal manera que se ejecuten de forma más rápida y más eficiente y que use menos memoria.
+* Puede dividirse en Optimización de código intermedio y Optimización de código final
+
 5. **Generación de Código:**
+* Generalmente produce código ensamblador 
+* Una traducción a otro lenguaje
+* Similar a la forma de traducir en un lenguaje natural.
+* Hace la traducción a partir de un lenguaje natural.
+* Puede dividirse en Generación de código intermedio y final
+
+## Análisis Léxico
+
+* Empieza a barrer cada uno de los símbolos del código.
+
+**Token:** Componente léxico, es una cadena de caracteres que posee un significado coherente en un lenguaje.
+
+**Lexema:** Secuencia de caracteres que tiene una correspondencia con el patrón para un token determinado.
+
+**Alfabeto(Σ):** Se refiere a algún conjunto finito de símbolos.
+
+**Hilera vacía(ε):** hilera de símbolos que no tiene ningún símbolo " ". 
+
+**Lenguaje:** Se refiere a algún conjunto de hileras generado en base a algún alfabeto.
+
+**Hilera(string):** Secuencia finita de símbolos.
+
+**Clase de token:** La forma en la que clasificamos cada una de las palabras en el análisis léxico.
+
+* Que condiciones debe cumplir la palabra para que cumpla con la clase de token.
+
+* Identificadores, enteros, keywords, espacios en blanco...
+### El análisis léxico debe cumplir con dos elementos:
+* Reconocer substrings correspondiete a los tokens => lexemas
+* Identificar token class de cada lexema => **<token class, lexema>**
+
+**Dificultades**
+* Una de las metas de los diseladores de sistemas léxicos es minimizar la cantidad de look ahead (mirar hacia adelante para revisar si tiene sentido lo que se está analizando).
+* EL lenguaje PL tiene pocas restricciones.
+* Los keywords no son reservados 
+* Conflicto con templates anidados en c++
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
