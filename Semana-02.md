@@ -68,6 +68,7 @@ c. (a+b)*(a+bb)
 * El estado inicial ->O
 * Un estado de aceptación: Dos circulos cocentricos
 * Una transición O->0
+
 **Reglas para determinar si una hilera es correcta**
 1. Si se pudo validar la hilera completa
 2. Si al final el estado actual es un estado de aceptación
