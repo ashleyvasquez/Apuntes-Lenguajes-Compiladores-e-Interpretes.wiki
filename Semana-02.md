@@ -45,12 +45,62 @@ b. 1(0+1)*1 + 1
 c. (0+1)*00 
 d.  (0+1)*1(0+1)*1(0+1)*1(0+1)*
 e. (0+1)* 110 (0+1)*
-f. 
+f. (0+1)*1(0+1)^9
+g.
 h.(0+1)+(0+1)^2+(0+1)^3
 
 ### 2.
 a. a*b*c*
-b. (a+b)*a*b*(a+b)*a*b*
+b. (a+b+c)*a*b*(a+b+c)*a*b*(a+b+c)*
 c. (a+b)*(a+bb)
+
+## Autómatas Finitos
+* Las expresiones regulares proveen la especificación
+* Los autómatas finitos proveen la implementación, o sea hace la validación de la expresión regular.
+### Componentes de un Autómata Finito:
+* Alfabeto de entrada Σ
+* Conjunto de estados S
+* Un estado inicial n => **no olvidar**
+* Un conjunto de estado de aceptación
+* Un conjunto de transiciones
+### Notación alternativa
+* Un estado O
+* El estado inicial ->O
+* Un estado de aceptación: Dos circulos cocentricos
+* Una transición O->0
+**Reglas para determinar si una hilera es correcta**
+1. Si se pudo validar la hilera completa
+2. Si al final el estado actual es un estado de aceptación
+
+**Transición** Para validar si cumple con las reglas de sintaxis.
+S1->^aS2
+* Otra clase de transición son los movimientos ε, no consume ningún valor de la hilera de entrada, está presente en los dos estados.
+* Consumir una entrada(movimiento de la cabeza lectora)
+
+
+### Autómatas de estado finito Determinístico
+* Una transición por entrada por valor: todas las transición que salen de un estado deben ser de **diferente** valor
+* No hay movimientos ε
+* No hay dos posibles movimientos para la misma entrada
+* Toma unicamente un camino
+* Son más rápidos para ejecutar
+
+### Autómatas de estado finito **No** Determinístico
+* Puede tener múltiples transiciones con el mismo valor
+* Si hay movimientos ε
+* Generalmente son más pequeños en tamaño
+
+### Proceso
+Especificación Lexica => Expresiones Regulares =>NFA => DFA =>Implementación DFA
+
+### ER a NFA
+* Ver en la presentación
+
+
+
+
+
+
+
 
 
