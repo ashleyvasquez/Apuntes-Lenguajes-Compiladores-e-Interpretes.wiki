@@ -25,8 +25,17 @@ _Árbol de parseo podado_
 
 **Left factoring**: Cuando dos producciones inician con el mismo token y genera ambiguedad. El top down no funciona correctamente en esos casos
 
+# 02/10/2020
 
-
-
-
+# Predictive Parsing
+* Similar a "recursive descendent" pero el parseador puede "predecir" cual producción utilizar.
+* look-ahead.
+* No hace backtracking.
+* Aceptan gramáticas LL(K) Left-to-right -> Left-most derivation -> K tokens lookahead.
+* Puede generar ambigüedad
+ ### Como mejorar el rpoblema de la ambiguedad
+* Retardar la decisión sobre la producción a utilizar.
+* La grmática Lefft-factored se utilizará para contruir la tabla de parseo (LL(1))
+* En lugar de funciones recursivas se tiene una pila
+* Tabla de predicción
 
