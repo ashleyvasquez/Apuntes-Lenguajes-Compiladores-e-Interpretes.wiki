@@ -1,6 +1,6 @@
 
-# Compiladores e interpretes
-# 2/9/2020
+# Compiladores e interpretes 11/2/22
+
 ## Historia
 * Lenguajes de programación: C++, Ruby, Javascript..
 * Lenguaje máquina: 1 y 0
