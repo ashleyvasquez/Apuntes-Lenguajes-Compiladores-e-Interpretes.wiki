@@ -14,6 +14,15 @@ Tiene 3 niveles:
 * John Backus - ForTran: Primer lenguaje de alto nivel.
 * Se crean los conceptos de Front End y Back End que dividía en dos el proceso de compilación.
 * Gramaticas de Libre Cotexto: Reglas que permiten que se escriba el código fuente.
+* 1993 C -> C++ programación orientada a objetos 
+* 1987 Unix 
+### 5ta era
+* 1991 Python 
+* 1991 Visual Basic
+* 1992 Ruby 
+* 1995: php,Java, Java script 
+ Video: https://youtu.be/TrzZ7YQyXbs
+
 ## Conceptos
 ### Interprete: 
 Es como una caja negra, que recibe el código fuente de un programa y los datos, está conformado por etapas/fases que validan que el código fuente esté correcto sintáxicamente y semánticamente, si todo está bien ejecuta una salida/resultado.
